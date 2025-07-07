@@ -8,10 +8,10 @@ Dieser Bereich beschreibt das Minecraft-Modpack, das für den deutschen Streamer
 > **Minecraft-Version:** 1.21.1<br />
 > **Empfohlener RAM:** 6 GB
 
-Das Modpack wird über das CurseForge-System bereitgestellt. Um den Launcher allen Spielern näher zu bringen, findet sich hier die [Installationsanleitung für CurseForge](DE_InstallationCF.md).
+Das Modpack wird über das CurseForge-System bereitgestellt. Um den Launcher allen Spielern näher zu bringen, findet sich hier die [Installationsanleitung für CurseForge](DE_InstallationCF).
 
-Wenn der CurseForge-Client bereits installiert ist, kann direkt mit der [Installation des Modpacks](DE_InstallationPack.md) begonnen werden.
+Wenn der CurseForge-Client bereits installiert ist, kann direkt mit der [Installation des Modpacks](DE_InstallationPack) begonnen werden.
 
 > [!TIP]
-> Eine Liste aller verwendeten Mods findet sich hier: [Mod-Liste](DE_ModList.md)<br />
+> Eine Liste aller verwendeten Mods findet sich hier: [Mod-Liste](DE_ModList)<br />
 Wenn für einen Mod eine detailliertere Erklärung notwendig ist, existiert diese als Unterseite der Mod-Liste.
