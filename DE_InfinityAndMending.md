@@ -6,11 +6,11 @@ Sehr viele Spielende wünschen sich, dass sich die Verzauberungen kombinieren la
 
 <div align="center">
 
-![Amboss und die zwei Bücher im Inventar](/img/InfinityAndMending_ItemsInInventory.png)
+![Amboss und die zwei Bücher im Inventar](img/InfinityAndMending_ItemsInInventory.png)
 
-![Amboss und die zwei Bücher im Inventar](/img/InfinityAndMending_ConvertedBow.png)
+![Amboss und die zwei Bücher im Inventar](img/InfinityAndMending_ConvertedBow.png)
 
-![Bogen mit beiden Verzauberungen](/img/InfinityAndMending_BowDescription_DE.png)
+![Bogen mit beiden Verzauberungen](img/InfinityAndMending_BowDescription_DE.png)
 
 </div>
 

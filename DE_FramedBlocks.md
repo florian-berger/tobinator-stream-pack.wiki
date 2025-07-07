@@ -3,7 +3,7 @@ Die „FramedBlocks“-Modifikation ist der geistige Nachfolger der „Carpenter
 
 <div align="center">
 
-  ![Crafting-Rezept für Framed Blocks](/img/FramedBlocks_Recipe.png)
+  ![Crafting-Rezept für Framed Blocks](img/FramedBlocks_Recipe.png)
 
 </div>
 

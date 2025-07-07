@@ -3,7 +3,7 @@ Die „Storage Drawers“-Modifikation ist den alten „Life in the Woods“ (sp
 
 <div align="center">
 
-  ![3x4 Blöcke großer Aufbau von 1x2-Eichenschubladen](/img/StorageDrawers_SetupRack.png)
+  ![3x4 Blöcke großer Aufbau von 1x2-Eichenschubladen](img/StorageDrawers_SetupRack.png)
 
 </div>
 
@@ -15,7 +15,7 @@ Lagererweiterungen können angebracht werden, indem man einen einfachen Rechtskl
 
 <div align="center">
 
-  ![Verwaltung eines Schubladen-Blocks mit aktiven Erweiterungen](/img/StorageDrawers_DrawerManagement_DE.png)
+  ![Verwaltung eines Schubladen-Blocks mit aktiven Erweiterungen](img/StorageDrawers_DrawerManagement_DE.png)
 
 </div>
 
@@ -33,6 +33,6 @@ Wenn an ein Set von Schubladen-Blöcken ein „Schubladennetzwerkeingang“ ange
 
 <div align="center">
 
-  ![Beispielhafter Aufbau einer automatischen Sortierung](/img/StorageDrawers_SetupAutomation.png)
+  ![Beispielhafter Aufbau einer automatischen Sortierung](img/StorageDrawers_SetupAutomation.png)
 
 </div>

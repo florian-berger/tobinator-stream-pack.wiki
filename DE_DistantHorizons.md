@@ -7,6 +7,6 @@ Das Rendering der Blöcke kann in den Optionen ganz einfach deaktiviert werden, 
 
 <div align="center">
 
-  ![Einstellungen der "Distant Horizons"-Mod erreicht man über diesen Button](/img/DistantHorizons_DE.png)
+  ![Einstellungen der "Distant Horizons"-Mod erreicht man über diesen Button](img/DistantHorizons_DE.png)
 
 </div>

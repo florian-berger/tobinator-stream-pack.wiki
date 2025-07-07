@@ -7,7 +7,7 @@ Waystones werden auf zwei unterschiedliche Arten generiert. Zum einen können si
 
 <div align="center">
 
-  ![Inaktiver Waystone am Rande eines Dorfes](/img/Waystones_InactiveStone.png)
+  ![Inaktiver Waystone am Rande eines Dorfes](img/Waystones_InactiveStone.png)
 
 </div>
 
@@ -16,7 +16,7 @@ Durch einen Rechtsklick auf einen Waystone wird dieser aktiviert: Er bekommt ein
 
 <div align="center">
 
-  ![Aktiver Waystone mit Partikeln](/img/Waystones_ActiveStone.png)
+  ![Aktiver Waystone mit Partikeln](img/Waystones_ActiveStone.png)
 
 </div>
 
@@ -28,7 +28,7 @@ Ein Klick auf den Namen eines anderen Waystones teleportiert die Person zum gew�
 
 <div align="center">
 
-  ![Auswahl des Teleportations-Ziels](/img/Waystones_TargetSelection_DE.png)
+  ![Auswahl des Teleportations-Ziels](img/Waystones_TargetSelection_DE.png)
 
 </div>
 
@@ -38,9 +38,9 @@ Um teils weite Reisen überflüssig zu machen, können Waystones auch via klassi
 
 <div align="center">
 
-  ![Rezept eines Warpsteins](/img/Waystones_RecipeWarpstone.png)
+  ![Rezept eines Warpsteins](img/Waystones_RecipeWarpstone.png)
 
-  ![Rezept eines klassischen Waystones. Die Steinziegel können beispielsweise auch durch gemeißelten Sandstein ersetzt werden](/img/Waystones_RecipeWaystone.png)
+  ![Rezept eines klassischen Waystones. Die Steinziegel können beispielsweise auch durch gemeißelten Sandstein ersetzt werden](img/Waystones_RecipeWaystone.png)
 
 </div>
 

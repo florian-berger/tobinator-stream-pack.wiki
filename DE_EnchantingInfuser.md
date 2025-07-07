@@ -7,7 +7,7 @@ Zusätzlich gilt: Ein mal verzaubert, können die Verzauberungen auf diesem Item
 
 <div align="center">
 
-  ![Enchanting Infuser in der Verzauberungsecke](/img/EnchantingInfuser_NewTable.png)
+  ![Enchanting Infuser in der Verzauberungsecke](img/EnchantingInfuser_NewTable.png)
 
 </div>
 
@@ -15,6 +15,6 @@ Die zweite Ausbaustufe, der „Advanced Enchanting Infuser“, erlaubt dieses da
 
 <div align="center">
 
-  ![Oberfläche der neuen Zaubertische](/img/EnchantingInfuser_UI_DE.png)
+  ![Oberfläche der neuen Zaubertische](img/EnchantingInfuser_UI_DE.png)
 
 </div>

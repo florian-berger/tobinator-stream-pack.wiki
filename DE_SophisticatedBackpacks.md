@@ -5,7 +5,7 @@ Als Basis wird immer ein normaler Rucksack benötigt. Dieser ist sehr einfach mi
 
 <div align="center">
 
-  ![Crafting-Rezept des Basis-Rucksacks](/img/SophisticatedBackpacks_RecipeBackpack.png)
+  ![Crafting-Rezept des Basis-Rucksacks](img/SophisticatedBackpacks_RecipeBackpack.png)
 
 </div>
 
@@ -36,7 +36,7 @@ Um einen Rucksack auf den Rücken zu setzen, muss man sein Inventar öffnen. Dor
 
 <div align="center">
 
-  ![Spieler mit Diamant-Rucksack auf dem Rücken](/img/SophisticatedBackpacks_PlayerWearingBackpack.png)
+  ![Spieler mit Diamant-Rucksack auf dem Rücken](img/SophisticatedBackpacks_PlayerWearingBackpack.png)
 
 </div>
 
@@ -46,7 +46,7 @@ Jeder Rucksack lässt sich individuell über verschiedene Upgrades erweitern. Um
 
 <div align="center">
 
-  ![Rezept der Upgrade-Basis](/img/SophisticatedBackpacks_RecipeUpgradeBase.png)
+  ![Rezept der Upgrade-Basis](img/SophisticatedBackpacks_RecipeUpgradeBase.png)
 
 </div>
 
