@@ -1,7 +1,7 @@
 # Navigation
 
 ## English
-- [Tobinator Stream-Pack](EN_Home)
+- [Tobinator Stream-Pack](EN_TobinatorStreamPack)
   - [Installation CurseForge](EN_InstallationCF)
   - [Installation Modpack](EN_InstallationPack)
   - [Mod list](EN_ModList)
@@ -19,7 +19,7 @@
     - [Waystones](EN_Waystones)
 
 ## German
-- [Tobinator Stream-Pack](DE_Home)
+- [Tobinator Stream-Pack](DE_TobinatorStreamPack)
   - [Installation CurseForge](DE_InstallationCF)
   - [Installation Modpack](DE_InstallationPack)
   - [Mod list](DE_ModList)
