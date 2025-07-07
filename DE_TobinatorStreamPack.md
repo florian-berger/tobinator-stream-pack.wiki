@@ -3,6 +3,9 @@
 Dieser Bereich beschreibt das Minecraft-Modpack, das für den deutschen Streamer [TobinatorLP](https://twitch.tv/TobinatorLP) erstellt wurde. Er spielt mit seinen Moderatoren auf diesem Server. Damit alle die notwendigen Schritte kennen, die zum Spielen notwendig sind, folgt hier die Dokumentation.
 
 > [!NOTE]
+> ### Modpack Informationen:
+> <br />
+> 
 > **Name:** Tobinator Stream-Pack<br />
 > **Modpack-Version:** 0.1.0<br />
 > **Minecraft-Version:** 1.21.1<br />
