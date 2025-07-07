@@ -5,7 +5,7 @@ Zum Start wird ein sogenanntes „Item Rohr“ benötigt. Dieses lässt sich aus
 
 <div align="center">
 
- ![Crafting-Rezept des "Item Rohr"](/img/Pipez_RecipePipe.png "Crafting-Rezept des \"Item Rohr\"")
+ ![Crafting-Rezept des "Item Rohr"](/img/Pipez_RecipePipe.png)
 
 </div>
 
@@ -13,7 +13,7 @@ Zur Konfiguration der Rohre wird ebenfalls ein „Schraubenschlüssel“-Item be
 
 <div align="center">
 
- ![Crafting-Rezept des Schraubenschlüssels](/img/Pipez_RecipeWrench.png "Crafting-Rezept des Schraubenschlüssels")
+ ![Crafting-Rezept des Schraubenschlüssels](/img/Pipez_RecipeWrench.png)
 
 </div>
 
@@ -21,7 +21,7 @@ Mit diesen Rohren lassen sich dann Kisten, Fässer und andere Blöcke, die ein e
 
 <div align="center">
 
-  ![Zwei Kisten, verbunden mit vier Item-Rohren](/img/Pipez_SetupChestWithFourPipes.png "Zwei Kisten, verbunden mit vier Item-Rohren")
+  ![Zwei Kisten, verbunden mit vier Item-Rohren](/img/Pipez_SetupChestWithFourPipes.png)
 
 </div>
 
@@ -29,7 +29,7 @@ Um nun dafür zu sorgen, dass die Items automatisch von der linken in die rechte
 
 <div align="center">
 
-  ![Als Ausgang markiertes Item-Rohr](/img/Pipez_SetupChestWithOutputPipe.png "Als Ausgang markiertes Item-Rohr")
+  ![Als Ausgang markiertes Item-Rohr](/img/Pipez_SetupChestWithOutputPipe.png)
 
 </div>
 

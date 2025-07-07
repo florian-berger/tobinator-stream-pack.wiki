@@ -15,6 +15,6 @@ Die zweite Ausbaustufe, der „Advanced Enchanting Infuser“, erlaubt dieses da
 
 <div align="center">
 
-  ![Oberfläche der neuen Zaubertische](/img/EnchantingInfuser_UI.png)
+  ![Oberfläche der neuen Zaubertische](/img/EnchantingInfuser_UI_DE.png)
 
 </div>
