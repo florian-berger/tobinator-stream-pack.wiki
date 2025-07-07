@@ -21,5 +21,4 @@ Zunächst muss man auf der [CurseForge-Website](https://www.curseforge.com/downl
 
 Nach Abschluss des Downloads muss die Installationsdatei gestartet werden. Der sich öffnende Assistent führt durch die vollständige Installation. Nach Abschluss erscheint eine “CurseForge”-Verknüpfung auf dem Desktop.
 
-
 Damit ist die Installation des Launchers abgeschlossen, und es kann mit der [Installation des Modpacks](DE_InstallationPack) fortgefahren werden.
