@@ -1,7 +1,7 @@
 # Mod-Liste
-The following lists show the status of modpack version **0.1.0**.
+The following lists show the status of modpack version **0.1.1**.
 
-## Modifikationen
+## Modifications
 
 * [\[Reforged\] Accurate Block Placement (by Binaris00)](https://www.curseforge.com/minecraft/mc-mods/reforged-accurate-block-placement)
 * [AmbientSounds 6 (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
@@ -28,8 +28,7 @@ The following lists show the status of modpack version **0.1.0**.
   * Genauere Beschreibung: → [Hier klicken](EN_Comforts)
 * [Configured (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/configured)
 * [Configured Defaults \[Forge & Fabric\] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/configured-defaults)
-* [Connected Glass (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/connected-glass)
-  * Genauere Beschreibung: → [Hier klicken](EN_ConnectedGlass)
+* [Continuity (by Pepper_Bell)](https://www.curseforge.com/minecraft/mc-mods/continuity)
 * [Controlling (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/controlling)
 * [CoroUtil (by Corosus)](https://www.curseforge.com/minecraft/mc-mods/coroutil)
 * [CraftPresence (by CDAGaming_)](https://www.curseforge.com/minecraft/mc-mods/craftpresence)
@@ -51,13 +50,14 @@ The following lists show the status of modpack version **0.1.0**.
 * [Enchantment Descriptions (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
 * [Entity Culling Fabric/Forge (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/entityculling)
 * [Extreme sound muffler - (Neo)Forge (by LeoBeliik)](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler)
+* [FerriteCore ((Neo)Forge) (by malte0811)](https://www.curseforge.com/minecraft/mc-mods/ferritecore)
+* [Forgified Fabric API (by Su5eD)](https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api)
+* [FramedBlocks (by XFactHD)](https://www.curseforge.com/minecraft/mc-mods/framedblocks)
+  * Genauere Beschreibung: → [Hier klicken](EN_FramedBlocks)
 * [FTB Essentials (Forge & Fabric) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials)
 * [FTB Library (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
 * [FTB Ultimine (Forge) (by FTB)](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge)
   * Genauere Beschreibung: → [Hier klicken](EN_FTBUltimine)
-* [FerriteCore ((Neo)Forge) (by malte0811)](https://www.curseforge.com/minecraft/mc-mods/ferritecore)
-* [FramedBlocks (by XFactHD)](https://www.curseforge.com/minecraft/mc-mods/framedblocks)
-  * Genauere Beschreibung: → [Hier klicken](EN_FramedBlocks)
 * [Fuel Goes Here (by LobsterJonn)](https://www.curseforge.com/minecraft/mc-mods/fuelgoeshere)
 * [Fusion (Connected Textures) (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures)
 * [Get It Together, Drops! (by bl4ckscor3)](https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops)
@@ -102,6 +102,7 @@ The following lists show the status of modpack version **0.1.0**.
 * [Reese's Sodium Options (by FlashyReese)](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options)
 * [RightClickHarvest (by jamalam360)](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest)
 * [Searchables (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/searchables)
+* [Sinytra Connector (by Su5eD)](https://www.curseforge.com/minecraft/mc-mods/sinytra-connector)
 * [Skin Layers 3D (Fabric/Forge) (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d)
 * [Sodium (by JellySquid)](https://www.curseforge.com/minecraft/mc-mods/sodium)
 * [Sodium Extra (by FlashyReese)](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)
@@ -126,12 +127,10 @@ The following lists show the status of modpack version **0.1.0**.
   * Genauere Beschreibung: → [Hier klicken](EN_Waystones)
 
 ## Shader
-
 * [BSL Shaders (by capttatsu)](https://www.curseforge.com/minecraft/shaders/bsl-shaders)
 * [Complementary Shaders - Reimagined (by EminGT)](https://www.curseforge.com/minecraft/shaders/complementary-reimagined)
 
 ## Resource Packs
-
 * [Default Dark Mode (by nebulr)](https://www.curseforge.com/minecraft/texture-packs/default-dark-mode)
 * [Dramatic Skys (by thebaum64)](https://www.curseforge.com/minecraft/texture-packs/dramatic-skys)
 * [Dynamic Surroundings Sounds Pack (by AS12)](https://www.curseforge.com/minecraft/texture-packs/dynamic-surroundings-remastered)

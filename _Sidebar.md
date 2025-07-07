@@ -2,6 +2,7 @@
 
 ## English
 - [Tobinator Stream-Pack](EN_TobinatorStreamPack)
+  - [Changelog](EN_Changelog)
   - [Installation CurseForge](EN_InstallationCF)
   - [Installation Modpack](EN_InstallationPack)
   - [Mod list](EN_ModList)
@@ -20,6 +21,7 @@
 
 ## German
 - [Tobinator Stream-Pack](DE_TobinatorStreamPack)
+  - [Changelog](DE_Changelog)
   - [Installation CurseForge](DE_InstallationCF)
   - [Installation Modpack](DE_InstallationPack)
   - [Mod list](DE_ModList)
