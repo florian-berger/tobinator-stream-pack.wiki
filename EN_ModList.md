@@ -71,7 +71,8 @@ The following lists show the status of modpack version **0.1.1**.
 * [Infinity and Mending (by auuruum)](https://www.curseforge.com/minecraft/mc-mods/infinity-mending-datapack-mod)
   * Genauere Beschreibung: → [Hier klicken](EN_InfinityAndMending)
 * [Inventory HUD+ (by dmitrylovin)](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)
-* [Inventory Management Deluxe (by Project8gbDeRam)](https://www.curseforge.com/minecraft/mc-mods/inventory-management-deluxe)
+* ~~[Inventory Management Deluxe (by Project8gbDeRam)](https://www.curseforge.com/minecraft/mc-mods/inventory-management-deluxe)~~
+  * Temporarily deactivated because of a game breaking bug (https://github.com/Leclowndu93150/Inventory-Management/issues/1)
 * [Iris Shaders (by coderbot)](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
 * [ItemPhysic Lite (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/itemphysic-lite)
 * [Jade 🔍 (by Snownee)](https://www.curseforge.com/minecraft/mc-mods/jade)

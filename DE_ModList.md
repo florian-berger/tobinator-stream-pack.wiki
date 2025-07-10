@@ -72,6 +72,7 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
   * Genauere Beschreibung: → [Hier klicken](DE_InfinityAndMending)
 * [Inventory HUD+ (by dmitrylovin)](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)
 * [Inventory Management Deluxe (by Project8gbDeRam)](https://www.curseforge.com/minecraft/mc-mods/inventory-management-deluxe)
+  * Vorübergehend deaktiviert wegen eines spielverhindernden Fehlers (https://github.com/Leclowndu93150/Inventory-Management/issues/1)
 * [Iris Shaders (by coderbot)](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
 * [ItemPhysic Lite (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/itemphysic-lite)
 * [Jade 🔍 (by Snownee)](https://www.curseforge.com/minecraft/mc-mods/jade)
