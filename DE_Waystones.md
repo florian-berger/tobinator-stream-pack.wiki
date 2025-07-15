@@ -24,6 +24,9 @@ Durch einen Rechtsklick auf einen Waystone wird dieser aktiviert: Er bekommt ein
 
 Durch einen Rechtsklick auf einen bereits aktivierten Waystone wird der Name des aktuellen sowie aller anderen zur Verfügung stehenden anzeigen. Wenn der aktuelle Name angeklickt wird, kann man ihn selbst definieren und weitere Einstellungen treffen. Damit nicht jeder Spieler selbst die Waystones entdecken muss, empfiehlt es sich, ihn für jeden sichtbar zu machen („Visible to Everyone“ statt „Visible upon Activation“).
 
+> [!CAUTION]
+> Nur Nutzer im Creative-Modus können die Sichtbarkeit auf „Everyone“ umstellen! Falls ihr einen benötigt, dann müsst ihr den Modus wechseln oder alternativ einen Server-OP kontaktieren.
+
 Ein Klick auf den Namen eines anderen Waystones teleportiert die Person zum gewünschten Ziel.
 
 <div align="center">
