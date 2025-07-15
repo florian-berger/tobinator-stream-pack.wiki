@@ -23,6 +23,9 @@ Right-clicking on a Waystone activates it: it gains an inscription and a random 
 
 Right-clicking on an already activated Waystone will display its current name and all other available Waystones. If the current name is clicked, you can define it yourself and make further settings. To avoid every player having to discover the Waystones themselves, it is recommended to make them visible to everyone ("Visible to Everyone" instead of "Visible upon Activation").
 
+> [!CAUTION]
+> Only users in Creative mode can change the visibility to "Everyone"! If you need one, you have to change the mode or alternatively contact a server OP.
+
 Clicking on the name of another Waystone teleports the person to the desired destination.
 
 <div align="center">
