@@ -23,7 +23,7 @@
   - [Changelog](DE_Changelog)
   - [Installation CurseForge](DE_InstallationCF)
   - [Installation Modpack](DE_InstallationPack)
-  - [Mod list](DE_ModList)
+  - [Mod-Liste](DE_ModList)
     - [Comforts](DE_Comforts)
     - [Distant Horizons](DE_DistantHorizons)
     - [Enchanting Infuser](DE_EnchantingInfuser)
