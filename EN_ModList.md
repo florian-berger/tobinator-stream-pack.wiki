@@ -14,6 +14,7 @@ The following lists show the status of modpack version **0.1.1**.
 * [Better Modlist (by 1foxy2)](https://www.curseforge.com/minecraft/mc-mods/better-modlist-neoforge)
 * [Better Ping Display (by Quintinity)](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
 * [BetterF3 (by cominixo)](https://www.curseforge.com/minecraft/mc-mods/betterf3)
+* [Bibliocraft Legacy (by IchHabeHunger54)](https://www.curseforge.com/minecraft/mc-mods/bibliocraft-legacy)
 * [Bookshelf (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
 * [Bow Infinity Fix (Forge/Fabric) (by Parker8283)](https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix)
 * [Caelus API (Forge/NeoForge) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/caelus)
@@ -71,8 +72,7 @@ The following lists show the status of modpack version **0.1.1**.
 * [Infinity and Mending (by auuruum)](https://www.curseforge.com/minecraft/mc-mods/infinity-mending-datapack-mod)
   * Genauere Beschreibung: → [Hier klicken](EN_InfinityAndMending)
 * [Inventory HUD+ (by dmitrylovin)](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)
-* ~~[Inventory Management Deluxe (by Project8gbDeRam)](https://www.curseforge.com/minecraft/mc-mods/inventory-management-deluxe)~~
-  * Temporarily deactivated because of a game breaking bug (https://github.com/Leclowndu93150/Inventory-Management/issues/1)
+* [Inventory Management Deluxe (by Project8gbDeRam)](https://www.curseforge.com/minecraft/mc-mods/inventory-management-deluxe)
 * [Iris Shaders (by coderbot)](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
 * [ItemPhysic Lite (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/itemphysic-lite)
 * [Jade 🔍 (by Snownee)](https://www.curseforge.com/minecraft/mc-mods/jade)
