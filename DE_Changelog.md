@@ -1,6 +1,9 @@
 # Changelog
 Entdecke, was es Neues gibt! Dieses Changelog listet alle Updates der neuesten Modpack-Version auf, für ein reibungsloseres und packenderes Spielerlebnis.
 
+## 1.1.1
+* „Advanced XRay“ wurde entfernt, da die Mod nur aus Versehen hinzugefügt wurde
+
 ## 1.1.0
 * NeoForge aktualisiert: 21.1.186 -> 21.1.193
 * „Inventory Management Deluxe“ wurde wieder hinzugefügt, nachdem der Fehler behoben wurde

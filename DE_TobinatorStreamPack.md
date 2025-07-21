@@ -7,7 +7,7 @@ Dieser Bereich beschreibt das Minecraft-Modpack, das für den deutschen Streamer
 > <br />
 > 
 > **Name:** Tobinator Stream-Pack<br />
-> **Modpack-Version:** 1.1.0<br />
+> **Modpack-Version:** 1.1.1<br />
 > **Minecraft-Version:** 1.21.1<br />
 > **Empfohlener RAM:** 6 GB
 
