@@ -1,5 +1,5 @@
 # Mod-Liste
-The following lists show the status of modpack version **0.1.1**.
+The following lists show the status of modpack version **1.1.1**.
 
 ## Modifications
 
