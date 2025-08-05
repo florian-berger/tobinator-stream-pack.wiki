@@ -1,10 +1,11 @@
 # Mod-Liste
-Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
+Die folgenden Listen zeigen den Stand der Modpack-Version **1.2.0** auf.
 
 ## Modifikationen
 
 * [\[Reforged\] Accurate Block Placement (by Binaris00)](https://www.curseforge.com/minecraft/mc-mods/reforged-accurate-block-placement)
 * [AmbientSounds 6 (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
+* [Apothic Spawners (by Shadows_of_Fire)](https://www.curseforge.com/minecraft/mc-mods/apothic-spawners)
 * [AppleSkin (by squeek502)](https://www.curseforge.com/minecraft/mc-mods/appleskin)
 * [Architectury API (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 * [Balm (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm)
@@ -17,7 +18,7 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 * [Bibliocraft Legacy (by IchHabeHunger54)](https://www.curseforge.com/minecraft/mc-mods/bibliocraft-legacy)
 * [Bookshelf (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
 * [Bow Infinity Fix (Forge/Fabric) (by Parker8283)](https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix)
-* [Caelus API (Forge/NeoForge) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/caelus)
+* [Caelus API (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/caelus)
 * [Charm of Undying (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/charm-of-undying)
 * [Chat Heads (by dzwdz)](https://www.curseforge.com/minecraft/mc-mods/chat-heads)
 * [Clean Swing Through Grass (by Raycoms)](https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass)
@@ -28,7 +29,7 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 * [Comforts (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/comforts)
   * Genauere Beschreibung: → [Hier klicken](DE_Comforts)
 * [Configured (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/configured)
-* [Configured Defaults \[Forge & Fabric\] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/configured-defaults)
+* [Configured Defaults (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/configured-defaults)
 * [Continuity (by Pepper_Bell)](https://www.curseforge.com/minecraft/mc-mods/continuity)
 * [Controlling (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/controlling)
 * [CoroUtil (by Corosus)](https://www.curseforge.com/minecraft/mc-mods/coroutil)
@@ -46,10 +47,11 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 * [Durability Tooltip (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/durability-tooltip)
 * [Dynamic Surroundings (by OreCruncher)](https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings)
 * [Elytra Slot (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/elytra-slot)
-* [Enchanting Infuser \[Forge & Fabric\] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/enchanting-infuser-forge)
+* [Enchanting Infuser (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/enchanting-infuser)
   * Genauere Beschreibung: → [Hier klicken](DE_EnchangingInfuser)
 * [Enchantment Descriptions (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
 * [Entity Culling Fabric/Forge (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/entityculling)
+* [Etched (by jacksonhardaway)](https://www.curseforge.com/minecraft/mc-mods/etched)
 * [Extreme sound muffler - (Neo)Forge (by LeoBeliik)](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler)
 * [FerriteCore ((Neo)Forge) (by malte0811)](https://www.curseforge.com/minecraft/mc-mods/ferritecore)
 * [Forgified Fabric API (by Su5eD)](https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api)
@@ -62,6 +64,7 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 * [Fuel Goes Here (by LobsterJonn)](https://www.curseforge.com/minecraft/mc-mods/fuelgoeshere)
 * [Fusion (Connected Textures) (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures)
 * [Get It Together, Drops! (by bl4ckscor3)](https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops)
+* [Granular Mob Griefing (by smbarbour)](https://www.curseforge.com/minecraft/mc-mods/granular-mob-griefing)
 * [GraveStone Mod (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod)
   * Genauere Beschreibung: → [Hier klicken](DE_GraveStoneMod)
 * [Hey Berry! SHUT UP (by LobsterJonn)](https://www.curseforge.com/minecraft/mc-mods/heyberryshutup)
@@ -83,7 +86,7 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 * [Just Enough Resources (JER) (by way2muchnoise)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)
 * [Just Zoom (by Keksuccino)](https://www.curseforge.com/minecraft/mc-mods/just-zoom)
 * [Konkrete \[Forge/NeoForge\] (by Keksuccino)](https://www.curseforge.com/minecraft/mc-mods/konkrete)
-* [Leaves Be Gone \[Forge & Fabric\] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/leaves-be-gone)
+* [Leaves Be Gone (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/leaves-be-gone)
 * [Legendary Tooltips \[Neo/Forge\] (by Grend_G)](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips)
 * [Login Protection\[Forge/Fabric\] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/login-protection)
 * [ModernFix (by embeddedt)](https://www.curseforge.com/minecraft/mc-mods/modernfix)
@@ -93,12 +96,15 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 * [NetherPortalFix (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/netherportalfix)
 * [No Chat Reports (by Aizistral)](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports)
 * [Packet Fixer (by TonimatasDEV)](https://www.curseforge.com/minecraft/mc-mods/packet-fixer)
-* [Pick Up Notifier \[Forge & Fabric\] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/pick-up-notifier)
+* [PandaLib (by ThePandaOliver)](https://www.curseforge.com/minecraft/mc-mods/pandalib)
+* [Panda's Falling Tree's (by ThePandaOliver)](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees)
+* [Pick Up Notifier (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/pick-up-notifier)
 * [Pipez (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/pipez)
   * Genauere Beschreibung: → [Hier klicken](DE_Pipez)
+* [Placebo (by Shadows_of_Fire)](https://www.curseforge.com/minecraft/mc-mods/placebo)
 * [Prickle (by DarkhaxDev)](https://www.curseforge.com/minecraft/mc-mods/prickle)
 * [Prism \[Neo/Forge\] (by Grend_G)](https://www.curseforge.com/minecraft/mc-mods/prism-lib)
-* [Puzzles Lib \[Forge & Fabric\] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib)
+* [Puzzles Lib (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib)
 * [Rebind Narrator (by quat)](https://www.curseforge.com/minecraft/mc-mods/rebind-narrator)
 * [Reese's Sodium Options (by FlashyReese)](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options)
 * [RightClickHarvest (by jamalam360)](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest)
@@ -130,6 +136,7 @@ Die folgenden Listen zeigen den Stand der Modpack-Version **0.1.1** auf.
 ## Shader
 * [BSL Shaders (by capttatsu)](https://www.curseforge.com/minecraft/shaders/bsl-shaders)
 * [Complementary Shaders - Reimagined (by EminGT)](https://www.curseforge.com/minecraft/shaders/complementary-reimagined)
+* [Photon Shader (by sixthsurge)](https://www.curseforge.com/minecraft/shaders/photon-shader)
 
 ## Resource Packs
 * [Default Dark Mode (by nebulr)](https://www.curseforge.com/minecraft/texture-packs/default-dark-mode)

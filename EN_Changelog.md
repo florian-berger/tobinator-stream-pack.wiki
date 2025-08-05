@@ -1,6 +1,26 @@
 # Changelog
 Discover what's new! This changelog details all the updates in the latest version of the Modpack, ensuring a smoother and more thrilling experience.
 
+## 1.2.0
+* New mods:
+  * Apothic Spawners
+  * Etched
+  * Granular Mob Griefing
+  * Panda's Falling Trees
+  * PandaLib
+* New Shader:
+  * Photon Shader
+* Updated mods:
+  * Bibliocraft Legacy
+  * Enchanting Infuser
+  * Packet Fixer
+  * Sophisticated Backpacks
+  * Sophisticated Core
+  * Sound Physics Remastered
+  * Storage Drawers
+* Updated Resource Packs:
+  * Dynamic Surroundings Sounds Pack
+
 ## 1.1.1
 * Removed "Advanced XRay", as the mod was only added by accident
 
