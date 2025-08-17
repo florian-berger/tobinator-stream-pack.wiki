@@ -6,6 +6,7 @@ The following lists show the status of modpack version **1.2.0**.
 * [\[Reforged\] Accurate Block Placement (by Binaris00)](https://www.curseforge.com/minecraft/mc-mods/reforged-accurate-block-placement)
 * [AmbientSounds 6 (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/ambientsounds)
 * [Apothic Spawners (by Shadows_of_Fire)](https://www.curseforge.com/minecraft/mc-mods/apothic-spawners)
+  * Detailed description: → [Click here](EN_ApothicSpawners)
 * [AppleSkin (by squeek502)](https://www.curseforge.com/minecraft/mc-mods/appleskin)
 * [Architectury API (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 * [Balm (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm)
