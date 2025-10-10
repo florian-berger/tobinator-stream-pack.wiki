@@ -1,6 +1,64 @@
 # Changelog
 Entdecke, was es Neues gibt! Dieses Changelog listet alle Updates der neuesten Modpack-Version auf, für ein reibungsloseres und packenderes Spielerlebnis.
 
+## 1.3.0
+* NeoForge aktualisiert: 21.1.193 -> 21.1.205
+* Neue Mods:
+  * Cable Facades
+  * FTB Chunks (Forge)
+  * FTB Teams (Forge)
+  * Global XP
+* Aktualisierte Mods:
+  * AmbientSounds 6
+  * Balm
+  * Better Modlist
+  * Bibliocraft Legacy
+  * Bookshelf
+  * Chat Heads
+  * Collective
+  * Configured
+  * CraftPresence
+  * CreativeCore
+  * Durability Tooltip
+  * Enchanting Infuser
+  * Enchantment Descriptions
+  * Entity Culling Fabric/Forge
+  * Etched
+  * Extreme sound muffler - (Neo)Forge
+  * Forgified Fabric API
+  * FramedBlocks
+  * FTB Essentials (Forge & Fabric)
+  * FTB Library (Forge)
+  * FTB Ultimine (Forge)
+  * Fusion (Connected Textures)
+  * Get It Together, Drops!
+  * GraveStone Mod
+  * Jade 🔍
+  * Just Enough Items (JEI)
+  * ModernFix
+  * More Overlays Updated
+  * Packet Fixer
+  * Placebo
+  * Porting Dead Libs
+  * Prickle
+  * Puzzles Lib
+  * Rebind Narrator
+  * RightClickHarvest
+  * Sinytra Connector
+  * Skin Layers 3D
+  * Sophisticated Backpacks
+  * Sophisticated Core
+  * Sound Physics Remastered
+  * Storage Drawers
+  * UniLib
+  * Visual Workbench
+  * Waystones
+* Aktualisierte Resource Packs:
+  * Dramatic Skys
+  * Dynamic Surroundings Sounds Pack
+* Aktualisierte Shader:
+  * Complementary Shaders - Reimagined
+
 ## 1.2.0
 * Neue Mods:
   * Apothic Spawners
