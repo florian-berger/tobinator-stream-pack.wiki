@@ -7,9 +7,9 @@ This section describes the Minecraft modpack created for the German streamer [To
 > <br />
 > 
 > **Name:** Tobinator Stream-Pack<br />
-> **Modpack version:** 1.3.0<br />
+> **Modpack version:** 1.4.0<br />
 > **Minecraft version:** 1.21.1<br />
-> **Recommended RAM:** 6 GB
+> **Recommended RAM:** 7 GB
 
 The modpack is provided via the CurseForge system. To familiarize all players with the launcher, the [CurseForge installation guide](EN_InstallationCF) can be found here.
 
