@@ -1,9 +1,18 @@
 # Changelog
 Discover what's new! This changelog details all the updates in the latest version of the Modpack, ensuring a smoother and more thrilling experience.
 
+## 1.4.1
+* New mods:
+  * MalisisSwitchesReborn
+  * Platform
+  * Vanilla Backport
+
+* Updated mods:
+  * Indestructible Tools
+
 ## 1.4.0
 * NeoForge updated: 21.1.205 -> 21.1.230
-*  New mods:
+* New mods:
   * Configurable Cane
   * Indestructible Tools
   * Macaw's Bridges

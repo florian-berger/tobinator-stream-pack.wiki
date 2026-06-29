@@ -7,7 +7,7 @@ This section describes the Minecraft modpack created for the German streamer [To
 > <br />
 > 
 > **Name:** Tobinator Stream-Pack<br />
-> **Modpack version:** 1.4.0<br />
+> **Modpack version:** 1.4.1<br />
 > **Minecraft version:** 1.21.1<br />
 > **Recommended RAM:** 7 GB
 

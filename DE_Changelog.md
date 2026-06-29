@@ -1,6 +1,15 @@
 # Changelog
 Entdecke, was es Neues gibt! Dieses Changelog listet alle Updates der neuesten Modpack-Version auf, für ein reibungsloseres und packenderes Spielerlebnis.
 
+## 1.4.1
+* Neue Mods:
+  * MalisisSwitchesReborn
+  * Platform
+  * Vanilla Backport
+
+* Aktualisierte Mods:
+  * Indestructible Tools
+
 ## 1.4.0
 * NeoForge aktualisiert: 21.1.205 -> 21.1.230
 * Neue Mods:
